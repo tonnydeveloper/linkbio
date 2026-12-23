@@ -99,14 +99,15 @@ section.infos {
     background: #FFFFFF;
 }
 
-.logo-text {
-    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-    font-size: 1.1rem;
-    font-weight: 700;
-    color: var(--sage-text);
-    border: 1.5px solid var(--text-main);
-    border-radius: 8px;
-    padding: 6px 10px;
+button.link-card {
+    width: 100%;
+    text-align: left;
+    font: inherit;
+    cursor: pointer;
+}
+
+img.logoimg{
+    width: 100%;
 }
 
 section.infos h1 {
@@ -247,6 +248,12 @@ section.links ul {
 .arrow {
     font-size: 0.85rem;
     color: var(--text-muted);
+}
+
+.domain-pill.copied {
+    background-color: var(--sage-bg);
+    border-color: var(--sage-text);
+    color: var(--sage-text);
 }
 
 /* =========================
