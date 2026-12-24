@@ -256,6 +256,73 @@ section.links ul {
     color: var(--sage-text);
 }
 
+.infos, .links li, footer{
+    animation: popInUp 0.6s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+.infos{
+    animation-delay: 0.09s;
+}
+.links li:nth-child(1) {
+    animation-delay: 0.15s;
+}
+.links li:nth-child(2) {
+    animation-delay: 0.25s;
+}
+.links li:nth-child(3) {
+    animation-delay: 0.35s;
+}
+.links li:nth-child(4) {
+    animation-delay: 0.45s;
+}
+.links li:nth-child(5) {
+    animation-delay: 0.55s;
+}
+.links li:nth-child(6) {
+    animation-delay: 0.65s;
+}
+footer {
+    animation-delay: 0.65s;
+}
+.links li:first-child .link-card{
+    animation: softPulse 2.2s infinite;
+}
+
+/* =========================
+    ANIMATIONS
+   ========================*/
+
+@keyframes popInUp {
+    0%{
+        opacity: 0;
+        transform: translateY(25px) scale(0.95);
+    }
+    70% {
+        opacity: 1;
+        transform: translateY(-6px) scale(1.02);
+    }
+    100%{
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+@keyframes softPulse {
+    0%, 100%{
+        transform: scale(1);
+        box-shadow: 0 0 0 0 rgba(120, 140, 120, 0.4);
+    }
+    50%{
+        transform: scale(1.02);
+        box-shadow: 0 0 0 8px rgba(120, 140, 120, 0);
+    }
+}
+
+@media(prefers-reduced-motion: reduce){
+    .infos, .links li, footer, .links li:first-child .link-card{
+        animation: none;
+    }
+}
+
 /* =========================
    TABLET (768px até 1023px)
    ========================= */
